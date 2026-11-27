@@ -23,4 +23,4 @@ Check my sp for more abt me and feel free to int anywhere!!
 <br />------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <b> <p align="center">[StrawPage](https://stinkybamf.straw.page)  / [Tumblr](https://www.tumblr.com/blog/skyesogoofy)<br />
-<a href="https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Fskyesogoofy%2Fgithub-visitors-badge"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fskyesogoofy%2Fgithub-visitors-badge&labelColor=%23821111&countColor=%23821111" /></a>  <br />
+![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fskyesogoofy&label=BAMFLINGS&labelColor=%234d5790&countColor=%236d76ab&style=flat&labelStyle=upper)
