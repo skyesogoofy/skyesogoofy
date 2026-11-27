@@ -1,5 +1,5 @@
 
-<img width="960" alt="Image" src="https://github.com/user-attachments/assets/c05105ba-be86-4754-b671-734a33190ca7" /><br />
+<img width="960" alt="Image" src="https://github.com/skyesogoofy/skyesogoofy/blob/main/giphy%20(1).gif" /><br />
 
 <br />-------------------------------------------------------------------------------------------------------------------------------------------------------
  <details>
