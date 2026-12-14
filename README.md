@@ -6,7 +6,7 @@
 <summary><b> <p align="center">⬇️ about me ⬇️</p></b></summary>
   <br>
   <br><br><br>
-<b> Hiii! I'm Skye or Kate , i go by she/they! I'm a Kate Bishop kin! I'm a huuuge Parker Robbins fan, usually sat as him!!
+<b> Hiii! I'm Skye or Kate , i go by she/they! I'm a Kate Bishop kin!
 
 I have AUDHD and anxiety so i tend to be awkward and not the greatest at small talk so please bear with me!
 
